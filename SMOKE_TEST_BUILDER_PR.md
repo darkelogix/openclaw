@@ -1,0 +1,3 @@
+- Creates a dedicated branch for Builder-driven smoke-test changes using a date-stamped naming convention.
+- Automates adding and committing a scoped documentation change to validate end-to-end git workflow.
+- Pushes the branch and opens a pull request targeting `dev` to verify remote collaboration and review flow.
